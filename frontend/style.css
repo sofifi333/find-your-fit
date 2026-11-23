@@ -1,0 +1,266 @@
+body {
+    margin: 0;
+    background-color: #F5F1E8;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: #353A35;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: #DCE5D9;
+}
+
+nav h2 {
+    font-size: 25px;
+    margin: 0;
+}
+
+nav div a {
+    color:#353A35;
+    margin: 0 15px;
+}
+
+.navButton {
+    background-color: #718675;
+    color: whitesmoke;
+    padding: 10px 20px;
+    border-radius: 25px;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px 50px;
+    gap: 40px;
+}
+
+.heroContent {
+    flex: 1;
+}
+
+.heroContent h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+    color: #353A35;
+}
+
+.heroContent p {
+    font-size: 16px;
+    line-height: 2;
+    color: #535A52;
+    margin-bottom: 25px;
+}
+
+.heroButton {
+    display: inline-block;
+    background-color: #718675;
+    color:whitesmoke; 
+    padding: 10px 25px;
+    border-radius: 25px;
+}
+
+.heroImage {
+    flex: 1;
+}
+
+.heroImage img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 10px;
+    display: block;
+}
+
+.features {
+    padding: 70px 50px;
+    background-color: #DCE5D9;
+}
+
+.sectionHeading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.sectionHeading h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.sectionHeading p {
+    font-size: 15px;
+    color: #535A52;
+}
+
+.featureContainer {
+    display: flex;
+    gap: 25px;
+}
+
+.featureCard {
+    flex: 1;
+    background-color:#FFFFFF;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.featureCard h3 {
+    font-size: 20px;
+}
+
+.featureCard p {
+    font-size: 15px;
+    line-height: 2;
+    color: #535A52
+}
+
+.about {
+    padding: 80px 50px;
+    text-align: center;
+    background-color: #F5F1E8;
+}
+
+.about h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    font-size: 15px;
+    line-height: 2;
+    max-width: 650px;
+    margin: 0 auto;
+    color: #535A52;
+}
+
+footer {
+    background-color: #b5c3b1;
+    color: whitesmoke;
+    text-align: center;
+    padding: 25px;
+}
+
+footer h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    font-size: 13px;;
+    margin: 0;
+}
+
+.signupSection {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 70px 20px;
+}
+
+.signupContainer {
+    background-color: #FFFFFF;
+    padding: 40px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 400px;
+}
+
+.signupContainer h1 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.signupContainer p {
+    text-align: center;
+    color: #535A52;
+    margin-bottom: 25px;
+}
+
+.signupContainer label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.signupContainer input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #DCE5D9;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.signupContainer button {
+    width: 100%;
+    padding: 13px;
+    background-color: #718675;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.signupContainer a {
+    color: #718675;
+}
+
+.loginSection {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 70px 20px;
+}
+
+.loginContainer {
+    background-color: #FFFFFF;
+    padding: 40px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 400px;
+}
+
+.loginContainer h1 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.loginContainer p {
+    text-align: center;
+    color: #535A52;
+    margin-bottom: 25px;
+}
+
+.loginContainer label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.loginContainer input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #DCE5D9;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.loginContainer button {
+    width: 100%;
+    padding: 13px;
+    background-color: #718675;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.loginContainer a {
+    color: #718675;
+}
+
