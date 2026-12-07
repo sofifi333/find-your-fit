@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Outfit Builder | Find Your Fit</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+    <nav>
+
+        <a href="dashboard.html" class="logo">
+
+            <img src="logo.png" alt="Find Your Fit">
+
+        </a>
+
+        <div class="navLinks">
+
+            <a href="closet.html">My Closet</a>
+
+            <a href="outfitBuilder.html" class="active">Outfit Builder</a>
+
+            <a href="savedOutfits.html">Saved Outfits</a>
+
+            <a href="#" class="accountIcon">
+
+                <img src="accountIcon.png" alt="My account">
+
+            </a>
+
+        </div>
+
+    </nav>
+
+    <section class="closetIntro">
+
+        <div class="closetIntroContent">
+
+            <h1 id="builderTitle">Outfit Builder</h1>
+
+            <p>Click pieces from your closet to build a look</p>
+
+        </div>
+
+    </section>
+
+    <section class="builderLayout">
+
+        <div class="builderCloset">
+
+            <div class="closetCategories" id="builderCategories"></div>
+
+            <p id="itemCount">Loading...</p>
+
+            <div class="clothingGrid pickGrid" id="pickGrid"></div>
+
+        </div>
+
+        <aside class="lookPanel">
+
+            <h2>Your Look</h2>
+
+            <div id="lookPreview"></div>
+
+            <form id="outfitForm">
+
+                <label for="outfitName">Outfit name</label>
+                <input type="text" id="outfitName" name="name" maxlength="100" placeholder="e.g. Friday night" required>
+
+                <p class="fieldLabel">Show it</p>
+                <div class="modeChoice">
+                    <label><input type="radio" name="display_mode" value="figure" checked> On a figure</label>
+                    <label><input type="radio" name="display_mode" value="stack"> Stacked</label>
+                </div>
+
+                <label for="outfitPhoto">Photo of you wearing it (optional)</label>
+                <input type="file" id="outfitPhoto" name="photo" accept="image/jpeg,image/png,image/webp,image/heic">
+
+                <button type="submit" id="saveOutfit">Save Outfit</button>
+
+            </form>
+
+        </aside>
+
+    </section>
+
+    <footer>
+
+        <h3>Find Your Fit</h3>
+
+        <p>Your Closet. Your Style. Your Fit!</p>
+
+        <div class="footerLinks">
+
+            <a href="index.html">Home</a>
+
+            <a href="about.html">About</a>
+
+            <a href="gettingStarted.html">Get Started</a>
+
+        </div>
+
+        <p>2026 Find Your Fit. All rights reserved</p>
+
+    </footer>
+
+    <script src="js/api.js"></script>
+    <script src="js/looks.js"></script>
+    <script src="js/builder.js"></script>
+</body>
+</html>

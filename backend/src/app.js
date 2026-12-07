@@ -26,6 +26,9 @@ app.use('/uploads', express.static(UPLOAD_ROOT, noSniff));
 // Stock photos for color theory suggestions: backend/public/stock/...
 app.use('/stock', express.static(path.join(__dirname, '..', 'public', 'stock'), noSniff));
 
+// Sample clothing pictures used by the demo accounts in seed.sql: backend/public/samples/...
+app.use('/samples', express.static(path.join(__dirname, '..', 'public', 'samples'), noSniff));
+
 // Quick way to check the server is running: GET /api/health
 app.get('/api/health', (req, res) => res.json({ ok: true }));
 
