@@ -123,6 +123,7 @@ async function deleteOutfit(outfit, button) {
     loadOutfits();
   } catch (err) {
     button.textContent = err.message;
+    button.disabled = false;
   }
 }
 

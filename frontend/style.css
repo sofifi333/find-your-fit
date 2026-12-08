@@ -1,674 +1,655 @@
 body {
-    margin: 0;
-    background-color: #F5F1E8;
-    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-    color: #353A35;
+  margin: 0;
+  background-color: #f5f1e8;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  color: #353a35;
 }
 
 nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 10px 15px 10px 50px;
-    background-color: #DCE5D9;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 15px 10px 50px;
+  background-color: #dce5d9;
 }
 
 .navLinks {
-    display: flex;
-    align-items: center;
+  display: flex;
+  align-items: center;
 }
 
 .navLinks .navButton {
-    color: whitesmoke;
-    margin: 0;
+  color: whitesmoke;
+  margin: 0;
 }
 
 .logo img {
-    width: 100px;
-    display: block;
+  width: 100px;
+  display: block;
 }
 
 .accountIcon img {
-    width: 70px;
-    display: block;
+  width: 70px;
+  display: block;
 }
 
 .accountIcon img:hover {
-    transform: scale(1.2);
+  transform: scale(1.2);
 }
 
 nav div a {
-    color:#353A35;
-    margin: 0 15px;
-    text-decoration: none;
+  color: #353a35;
+  margin: 0 15px;
+  text-decoration: none;
 }
 
 .navLinks .accountIcon {
-    margin: 0;
+  margin: 0;
 }
 
 nav div a.active {
-    border-bottom: 2px solid #718675;
-    padding-bottom: 5px;
+  border-bottom: 2px solid #718675;
+  padding-bottom: 5px;
 }
 
 .navButton {
-    background-color: #718675;
-    color: whitesmoke;
-    padding: 10px 20px;
-    border-radius: 25px;
-    text-decoration: none;
+  background-color: #718675;
+  color: whitesmoke;
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
 }
 
 .hero {
-    text-align: center;
-    padding: 100px 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 70px 50px;
+  gap: 40px;
 }
 
 .heroContent {
-    max-width: 750px;
-    margin: 0 auto;
+  flex: 1;
 }
 
 .heroContent h1 {
-    font-size: 45px;
-    margin-bottom: 20px;
-    color: #353A35;
+  font-size: 45px;
+  margin-bottom: 20px;
+  color: #353a35;
 }
 
 .heroContent p {
-    font-size: 16px;
-    line-height: 2;
-    color: #535A52;
-    margin-bottom: 25px;
+  font-size: 16px;
+  line-height: 2;
+  color: #535a52;
+  margin-bottom: 25px;
 }
 
 .heroButton {
-    display: inline-block;
-    background-color: #718675;
-    color:whitesmoke; 
-    padding: 10px 25px;
-    border-radius: 25px;
-    text-decoration: none;
+  display: inline-block;
+  background-color: #718675;
+  color: whitesmoke;
+  padding: 10px 25px;
+  border-radius: 25px;
+  text-decoration: none;
 }
 
 .features {
-    padding: 70px 50px;
-    background-color: #DCE5D9;
+  padding: 70px 50px;
+  background-color: #dce5d9;
 }
 
 .sectionHeading {
-    text-align: center;
-    margin-bottom: 40px;
+  text-align: center;
+  margin-bottom: 40px;
 }
 
 .sectionHeading h2 {
-    font-size: 30px;
-    margin-bottom: 10px;
+  font-size: 30px;
+  margin-bottom: 10px;
 }
 
 .sectionHeading p {
-    font-size: 15px;
-    color: #535A52;
+  font-size: 15px;
+  color: #535a52;
 }
 
 .featureContainer {
-    display: flex;
-    gap: 25px;
+  display: flex;
+  gap: 25px;
 }
 
 .featureCard {
-    flex: 1;
-    background-color:#FFFFFF;
-    padding: 30px;
-    border-radius: 12px;
-    text-align: center;
+  flex: 1;
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
 }
 
 .featureCard h3 {
-    font-size: 20px;
+  font-size: 20px;
 }
 
 .featureCard p {
-    font-size: 15px;
-    line-height: 2;
-    color: #535A52
+  font-size: 15px;
+  line-height: 2;
+  color: #535a52;
 }
 
 footer {
-    background-color: #b5c3b1;
-    color: #353A35;
-    text-align: center;
-    padding: 25px;
+  background-color: #b5c3b1;
+  color: #353a35;
+  text-align: center;
+  padding: 25px;
 }
 
 footer h3 {
-    font-size: 25px;
-    margin-bottom: 10px;
+  font-size: 25px;
+  margin-bottom: 10px;
 }
 
 footer p {
-    font-size: 13px;;
-    margin: 0;
+  font-size: 13px;
+  margin: 0;
 }
 
 .footerLinks {
-    margin: 25px 0;
+  margin: 25px 0;
 }
 
 .footerLinks a {
-    color: #353A35;
-    margin: 0 15px;
-    text-decoration: none;
+  color: #353a35;
+  margin: 0 15px;
+  text-decoration: none;
 }
 
 .footerLinks a:hover {
-    text-decoration: underline;
+  text-decoration: underline;
 }
 
 .signupSection {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 70px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 70px 20px;
 }
 
 .signupContainer {
-    background-color: #FFFFFF;
-    padding: 40px;
-    border-radius: 15px;
-    width: 100%;
-    max-width: 400px;
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 400px;
 }
 
 .signupContainer h1 {
-    text-align: center;
-    font-size: 30px;
-    margin-bottom: 10px;
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 10px;
 }
 
 .signupContainer p {
-    text-align: center;
-    color: #535A52;
-    margin-bottom: 25px;
+  text-align: center;
+  color: #535a52;
+  margin-bottom: 25px;
 }
 
 .signupContainer label {
-    display: block;
-    margin-bottom: 8px;
-    font-size: 14px;
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
 }
 
 .signupContainer input {
-    width: 100%;
-    padding: 12px;
-    margin-bottom: 20px;
-    border: 1px solid #DCE5D9;
-    border-radius: 8px;
-    box-sizing: border-box;
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #dce5d9;
+  border-radius: 8px;
+  box-sizing: border-box;
 }
 
 .signupContainer button {
-    width: 100%;
-    padding: 13px;
-    background-color: #718675;
-    color: white;
-    border: none;
-    border-radius: 25px;
-    cursor: pointer;
+  width: 100%;
+  padding: 13px;
+  background-color: #718675;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
 }
 
 .signupContainer a {
-    color: #718675;
+  color: #718675;
 }
 
 .loginSection {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 70px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 70px 20px;
 }
 
 .loginContainer {
-    background-color: #FFFFFF;
-    padding: 40px;
-    border-radius: 15px;
-    width: 100%;
-    max-width: 400px;
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 400px;
 }
 
 .loginContainer h1 {
-    text-align: center;
-    font-size: 30px;
-    margin-bottom: 10px;
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 10px;
 }
 
 .loginContainer p {
-    text-align: center;
-    color: #535A52;
-    margin-bottom: 25px;
+  text-align: center;
+  color: #535a52;
+  margin-bottom: 25px;
 }
 
 .loginContainer label {
-    display: block;
-    margin-bottom: 8px;
-    font-size: 14px;
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
 }
 
 .loginContainer input {
-    width: 100%;
-    padding: 12px;
-    margin-bottom: 20px;
-    border: 1px solid #DCE5D9;
-    border-radius: 8px;
-    box-sizing: border-box;
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #dce5d9;
+  border-radius: 8px;
+  box-sizing: border-box;
 }
 
 .loginContainer button {
-    width: 100%;
-    padding: 13px;
-    background-color: #718675;
-    color: white;
-    border: none;
-    border-radius: 25px;
-    cursor: pointer;
+  width: 100%;
+  padding: 13px;
+  background-color: #718675;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
 }
 
 .loginContainer a {
-    color: #718675;
+  color: #718675;
 }
 
 .aboutIntro {
-    text-align: center;
-    padding: 60px 50px;
-    background-color: #F5F1E8;
+  text-align: center;
+  padding: 60px 50px;
+  background-color: #f5f1e8;
 }
 
 .aboutIntro h1 {
-    font-size: 40px;
-    margin-bottom: 15px;
+  font-size: 40px;
+  margin-bottom: 15px;
 }
 
 .aboutIntro p {
-    font-size: 18px;
-    color: #535A52;
+  font-size: 18px;
+  color: #535a52;
 }
 
 .aboutDetails {
-    display: flex;
-    gap: 25px;
-    padding: 20px 50px;
+  display: flex;
+  gap: 25px;
+  padding: 20px 50px;
 }
 
 .aboutCard {
-    flex: 1;
-    background-color: #FFFFFF;
-    padding: 30px;
-    border-radius: 12px;
+  flex: 1;
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
 }
 
 .aboutCard h2 {
-    font-size: 25px;
-    margin-bottom: 15px;
+  font-size: 25px;
+  margin-bottom: 15px;
 }
 
 .aboutCard p {
-    font-size: 16px;
-    line-height: 2;
-    color: #535A52;
+  font-size: 16px;
+  line-height: 2;
+  color: #535a52;
 }
 
 .creators {
-    text-align: center;
-    padding: 50px;
+  text-align: center;
+  padding: 50px;
 }
 
 .creators h2 {
-    font-size: 30px;
-    margin-bottom: 30px;
+  font-size: 30px;
+  margin-bottom: 30px;
 }
 
 .creatorContainer {
-    display: flex;
-    gap: 25px;
+  display: flex;
+  gap: 25px;
 }
 
 .creatorCard {
-    flex: 1;
-    background-color: #FFFFFF;
-    padding: 30px;
-    border-radius: 12px;
+  flex: 1;
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
 }
 
 .creatorCard img {
-    width: 80px;
-    height: 80px;
-    object-fit: contain;
-    background-color: #DCE5D9;
-    border-radius: 50%;
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  background-color: #dce5d9;
+  border-radius: 50%;
 }
 
 .creatorCard h3 {
-    font-size: 20px;
+  font-size: 20px;
 }
 
 .creatorCard p {
-    font-size: 15px;
-    color: #535A52;
+  font-size: 15px;
+  color: #535a52;
 }
 
 .gettingStarted {
-    padding: 20px 50px;
+  padding: 20px 50px;
 }
 
 .startButton {
-    text-align: center;
-    margin-top: 40px;
-    margin-bottom: 40px;
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 40px;
 }
 
 .tutorialStep {
-    display: flex;
-    align-items: center;
-    gap: 40px;
-    background-color: #FFFFFF;
-    padding: 40px;
-    border-radius: 12px;
-    margin-bottom: 30px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  margin-bottom: 30px;
 }
 
 .tutorialContent {
-    flex: 1;
+  flex: 1;
 }
 
 .tutorialContent h3 {
-    font-size: 15px;
-    color: #718675;
+  font-size: 15px;
+  color: #718675;
 }
 
 .tutorialContent h2 {
-    font-size: 30px;
+  font-size: 30px;
 }
 
 .tutorialContent p {
-    font-size: 16px;
-    line-height: 2;
-    color: #535A52;
+  font-size: 16px;
+  line-height: 2;
+  color: #535a52;
 }
 
 .tutorialImage {
-    flex: 1;
-    background-color: #DCE5D9;
-    padding: 70px 20px;
-    border-radius: 10px;
-    text-align: center;
+  flex: 1;
+  background-color: #dce5d9;
+  padding: 70px 20px;
+  border-radius: 10px;
+  text-align: center;
 }
 
 .tutorialStep.reverse {
-    flex-direction: row-reverse;
+  flex-direction: row-reverse;
 }
 
 .dashboardWelcome {
-    padding: 40px 50px 20px;
+  padding: 40px 50px 20px;
 }
 
 .dashboardWelcome h1 {
-    font-size: 35px;
-    margin-bottom: 10px;
+  font-size: 35px;
+  margin-bottom: 10px;
 }
 
 .dashboardWelcome p {
-    font-size: 16px;
-    color: #535A52;
+  font-size: 16px;
+  color: #535a52;
 }
 
 .quickSetup {
-    background-color: #DCE5D9;
-    margin: 20px 50px;
-    padding: 30px;
-    border-radius: 12px;
+  background-color: #dce5d9;
+  margin: 20px 50px;
+  padding: 30px;
+  border-radius: 12px;
 }
 
 .setupContent h3 {
-    font-size: 15px;
-    color: #718675;
+  font-size: 15px;
+  color: #718675;
 }
 
 .setupContent h2 {
-    font-size: 30px;
-    margin-bottom: 15px;
+  font-size: 30px;
+  margin-bottom: 15px;
 }
 
 .setupContent p {
-    font-size: 16px;
-    line-height: 2;
-    color: #535A52;
-    max-width: 600px;
+  font-size: 16px;
+  line-height: 2;
+  color: #535a52;
+  max-width: 600px;
 }
 
 .wardrobeStats {
-    padding: 20px 50px;
+  padding: 20px 50px;
 }
 
 .wardrobeStats h2 {
-    font-size: 25px;
-    margin-bottom: 25px;
+  font-size: 25px;
+  margin-bottom: 25px;
 }
 
 .statsContainer {
-    display: flex;
-    gap: 25px;
+  display: flex;
+  gap: 25px;
 }
 
 .statCard {
-    flex: 1;
-    background-color: #FFFFFF;
-    padding: 30px;
-    border-radius: 12px;
-    text-align: center;
+  flex: 1;
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
 }
 
 .statCard h3 {
-    font-size: 35px;
-    color: #718675;
-    margin: 10px 0;
+  font-size: 35px;
+  color: #718675;
+  margin: 10px 0;
 }
 
 .statCard p {
-    font-size: 16px;
-    color: #535A52;
+  font-size: 16px;
+  color: #535a52;
 }
 
 .closetPreview {
-    padding: 20px 50px 50px;
+  padding: 20px 50px 50px;
 }
 
 .closetHeading {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 .closetHeading h2 {
-    font-size: 25px;
+  font-size: 25px;
 }
 
 .closetHeading a {
-    color: #718675;
+  color: #718675;
 }
 
 .emptyCloset {
-    background-color: #FFFFFF;
-    padding: 50px;
-    border-radius: 12px;
-    text-align: center;
+  background-color: #ffffff;
+  padding: 50px;
+  border-radius: 12px;
+  text-align: center;
 }
 
 .emptyCloset h3 {
-    font-size: 25px;
+  font-size: 25px;
 }
 
 .emptyCloset p {
-    font-size: 16px;
-    color: #535A52;
-    margin-bottom: 25px;
+  font-size: 16px;
+  color: #535a52;
+  margin-bottom: 25px;
 }
 
 .closetIntro {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 40px 50px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 50px 20px;
 }
 
 .closetIntro h1 {
-    font-size: 35px;
-    margin-bottom: 10px;
+  font-size: 35px;
+  margin-bottom: 10px;
 }
 
 .closetIntro p {
-    font-size: 16px;
-    color: #535A52;
+  font-size: 16px;
+  color: #535a52;
 }
 
 .closetIntro button {
-    border: none;
-    cursor: pointer;
-    font-family: inherit;
-    font-size: 16px;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 16px;
 }
 
 .closetControls {
-    display: flex;
-    gap: 20px;
-    padding: 20px 50px;
+  display: flex;
+  gap: 20px;
+  padding: 20px 50px;
 }
 
 .closetControls input {
-    flex: 1;
-    padding: 12px;
-    border: 1px solid #DCE5D9;
-    border-radius: 8px;
-    font-family: inherit;
-    font-size: 16px;
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #dce5d9;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 16px;
 }
 
 .closetControls select {
-    padding: 12px;
-    border: 1px solid #DCE5D9;
-    border-radius: 8px;
-    background-color: #FFFFFF;
-    font-family: inherit;
-    font-size: 16px;
-    color: #353A35;
-    cursor: pointer;
+  padding: 12px;
+  border: 1px solid #dce5d9;
+  border-radius: 8px;
+  background-color: #ffffff;
+  font-family: inherit;
+  font-size: 16px;
+  color: #353a35;
+  cursor: pointer;
 }
 
 .closetCategories {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 15px;
-    padding: 10px 50px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 10px 50px 20px;
 }
 
 .categoryButton {
-    background-color: #FFFFFF;
-    color: #353A35;
-    border: 1px solid #DCE5D9;
-    border-radius: 25px;
-    padding: 10px 20px;
-    font-family: inherit;
-    font-size: 15px;
-    cursor: pointer;
+  background-color: #ffffff;
+  color: #353a35;
+  border: 1px solid #dce5d9;
+  border-radius: 25px;
+  padding: 10px 20px;
+  font-family: inherit;
+  font-size: 15px;
+  cursor: pointer;
 }
 
 .categoryButton.active {
-    background-color: #718675;
-    color: whitesmoke;
+  background-color: #718675;
+  color: whitesmoke;
 }
 
 .categoryButton:hover {
-    background-color: #DCE5D9;
-    color: #353A35;
+  background-color: #dce5d9;
+  color: #353a35;
 }
 
 .closetItems {
-    padding: 10px 50px 50px;
+  padding: 10px 50px 50px;
 }
 
 #itemCount {
-    font-size: 15px;
-    color: #535A52;
-    margin-bottom: 20px;
+  font-size: 15px;
+  color: #535a52;
+  margin-bottom: 20px;
 }
 
 .clothingGrid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
 }
 
 .clothingCard {
-    background-color: #FFFFFF;
-    border-radius: 12px;
-    overflow: hidden;
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
 }
 
 .clothingImage {
-    background-color: #DCE5D9;
-    height: 250px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+  background-color: #dce5d9;
+  height: 250px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .clothingDetails {
-    padding: 20px;
+  padding: 20px;
 }
 
 .clothingDetails h3 {
-    font-size: 20px;
-    margin-bottom: 10px;
+  font-size: 20px;
+  margin-bottom: 10px;
 }
 
 .clothingDetails p {
-    font-size: 15px;
-    color: #535A52;
+  font-size: 15px;
+  color: #535a52;
 }
 
 .clothingActions {
-    display: flex;
-    gap: 10px;
+  display: flex;
+  gap: 10px;
 }
 
 .clothingActions button {
-    flex: 1;
-    background-color: #FFFFFF;
-    color: #718675;
-    border: 1px solid #718675;
-    border-radius: 8px;
-    padding: 10px;
-    font-family: inherit;
-    cursor: pointer;
-}
-
-@media (max-width: 768px) {
-
-    nav {
-        padding: 10px 15px;
-    }
-
-    .logo img {
-        width: 80px;
-    }
-
-    .accountIcon img {
-        width: 50px;
-    }
-
-    nav div a {
-        margin: 0 8px;
-        font-size: 14px;
-    }
-
+  flex: 1;
+  background-color: #ffffff;
+  color: #718675;
+  border: 1px solid #718675;
+  border-radius: 8px;
+  padding: 10px;
+  font-family: inherit;
+  cursor: pointer;
 }
