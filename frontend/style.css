@@ -61,15 +61,13 @@ nav div a.active {
 }
 
 .hero {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 70px 50px;
-    gap: 40px;
+    text-align: center;
+    padding: 100px 50px;
 }
 
 .heroContent {
-    flex: 1;
+    max-width: 750px;
+    margin: 0 auto;
 }
 
 .heroContent h1 {
@@ -92,17 +90,6 @@ nav div a.active {
     padding: 10px 25px;
     border-radius: 25px;
     text-decoration: none;
-}
-
-.heroImage {
-    flex: 1;
-}
-
-.heroImage img {
-    width: 100%;
-    max-width: 500px;
-    border-radius: 10px;
-    display: block;
 }
 
 .features {
@@ -663,4 +650,25 @@ footer p {
     padding: 10px;
     font-family: inherit;
     cursor: pointer;
+}
+
+@media (max-width: 768px) {
+
+    nav {
+        padding: 10px 15px;
+    }
+
+    .logo img {
+        width: 80px;
+    }
+
+    .accountIcon img {
+        width: 50px;
+    }
+
+    nav div a {
+        margin: 0 8px;
+        font-size: 14px;
+    }
+
 }
