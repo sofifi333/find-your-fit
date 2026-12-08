@@ -434,4 +434,63 @@ p.formMessage {
     .lookPanel {
         position: static;
     }
+    
+    /* Add Clothing Form */
+    
+    .addClothing {
+        padding: 20px;
+    }
+
+    .clothingForm {
+        padding: 25px;
+    }
+
+    /* Outfit Builder Page */
+
+    .builderLayout {
+        padding: 0 20px 30px;
+        gap: 20px;
+    }
+
+    .builderCloset {
+        min-width: 0;
+    }
+
+    .pickGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .pickGrid .clothingImage {
+        height: 140px;
+    }
+
+    .lookPanel {
+        padding: 20px;
+        min-width: 0;
+    }
+
+    .modeChoice {
+        flex-wrap: wrap;
+    }
+
+    /* Saved Outfits Page */
+
+    .compareBar {
+        flex-wrap: wrap;
+        padding: 15px 20px;
+    }
+
+    .compareBar p {
+        flex-basis: 100%;
+    }
+
+    .compareView {
+        margin: 0 20px 20px;
+        padding: 15px;
+    }
+
+    .compareHeading {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
 }

@@ -63,13 +63,13 @@ nav div a.active {
 .hero {
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: center;
     padding: 70px 50px;
-    gap: 40px;
+    text-align: center;
 }
 
 .heroContent {
-    flex: 1;
+    max-width: 700px;
 }
 
 .heroContent h1 {
@@ -92,17 +92,6 @@ nav div a.active {
     padding: 10px 25px;
     border-radius: 25px;
     text-decoration: none;
-}
-
-.heroImage {
-    flex: 1;
-}
-
-.heroImage img {
-    width: 100%;
-    max-width: 500px;
-    border-radius: 10px;
-    display: block;
 }
 
 .features {
@@ -663,4 +652,216 @@ footer p {
     padding: 10px;
     font-family: inherit;
     cursor: pointer;
+}
+
+@media (max-width: 800px) {
+
+    nav {
+        flex-direction: column;
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .navLinks {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    nav div a {
+        margin: 5px;
+    }
+
+    .logo img {
+        width: 90px;
+    }
+
+    .accountIcon img {
+        width: 50px;
+    }
+    
+    .hero {
+        padding: 40px 20px;
+    }
+    
+    .heroContent h1 {
+        font-size: 32px;
+    }
+    
+    .features {
+        padding: 40px 20px;
+    }
+    
+    .featureContainer {
+        flex-direction: column;
+    }
+    
+    .featureCard {
+        padding: 20px;
+    }
+    
+    .aboutIntro {
+        padding: 40px 20px;
+    }
+    
+    .aboutIntro h1 {
+        font-size: 30px;
+    }
+    
+    .aboutDetails {
+        flex-direction: column;
+        padding: 20px;
+    }
+    
+    .creators {
+        padding: 30px 20px;
+    }
+    
+    .creatorContainer {
+        flex-direction: column;
+    }
+    
+    .aboutCard, .creatorCard {
+        padding: 20px;
+    }
+    
+    /* Getting Started Page */
+    
+    .gettingStarted {
+        padding: 20px;
+    }
+
+    .tutorialStep, .tutorialStep.reverse {
+        flex-direction: column;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .tutorialContent h2 {
+        font-size: 25px;
+    }
+
+    .tutorialImage {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 40px 20px;
+    }
+
+    .tutorialImage img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Login and Sign Up Pages */
+
+    .loginSection, .signupSection {
+        padding: 40px 20px;
+    }
+
+    .loginContainer, .signupContainer {
+        padding: 25px;
+        box-sizing: border-box;
+    }
+
+    /* Dashboard Page */
+
+    .dashboardWelcome {
+        padding: 30px 20px 10px;
+    }
+
+    .dashboardWelcome h1 {
+        font-size: 28px;
+    }
+
+    .quickSetup {
+        margin: 20px;
+        padding: 20px;
+    }
+
+    .wardrobeStats, .closetPreview {
+        padding: 20px;
+    }
+
+    .statsContainer {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .statCard, .emptyCloset {
+        padding: 20px;
+    }
+
+    /* My Closet Page */
+
+    .closetIntro {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 30px 20px 20px;
+        gap: 15px;
+    }
+
+    .closetIntro h1 {
+        font-size: 28px;
+    }
+
+    .closetControls {
+        flex-direction: column;
+        padding: 20px;
+        gap: 10px;
+    }
+
+    .closetControls input,
+    .closetControls select {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .closetCategories {
+        padding: 10px 20px 20px;
+        gap: 10px;
+    }
+
+    .categoryButton {
+        padding: 8px 15px;
+    }
+
+    .closetItems {
+        padding: 10px 20px 30px;
+    }
+
+    .clothingGrid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .clothingImage {
+        height: 180px;
+    }
+
+    .clothingDetails {
+        padding: 15px;
+        overflow-wrap: anywhere;
+    }
+
+    .clothingActions {
+        flex-wrap: wrap;
+    }
+
+    /* Footer */
+
+    footer {
+        padding: 20px;
+    }
+
+    .footerLinks {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .footerLinks a {
+        margin: 0;
+    }
+
 }

@@ -96,6 +96,7 @@ async function deleteItem(item, button) {
     loadItems();
   } catch (err) {
     button.textContent = err.message;
+    button.disabled = false;
   }
 }
 
