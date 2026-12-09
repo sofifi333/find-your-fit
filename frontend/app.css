@@ -494,3 +494,54 @@ p.formMessage {
         gap: 10px;
     }
 }
+
+/* ===================================================================
+   Getting Started: real screenshots in the tutorial steps
+   =================================================================== */
+
+.tutorialImage.hasScreenshot {
+    padding: 12px;
+}
+
+.tutorialImage img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 14px rgba(53, 58, 53, 0.12);
+}
+
+/* ===================================================================
+   Show/Hide password button on Login and Sign Up
+   =================================================================== */
+
+.passwordContainer {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;      /* the gap that used to sit under the password box */
+}
+
+.passwordContainer input {
+    flex: 1;
+    min-width: 0;
+    margin-bottom: 0;         /* so the box and button line up */
+}
+
+/* Small outlined button, like Edit/Delete, instead of the big green Login style */
+.passwordContainer button {
+    flex: none;
+    width: auto;
+    cursor: pointer;
+    padding: 10px 16px;
+    background-color: #FFFFFF;
+    color: #718675;
+    border: 1px solid #718675;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.passwordContainer button:hover {
+    background-color: #DCE5D9;
+}

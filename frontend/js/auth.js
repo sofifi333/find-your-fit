@@ -52,3 +52,29 @@ if (signupForm) {
     }
   });
 }
+
+// Get the password input and the Show/Hide button
+const passwordInput = document.getElementById("password");
+const togglePassword = document.getElementById("togglePassword");
+
+// Only run this if both elements exist on the page
+if (passwordInput && togglePassword) {
+
+    // Tell screen readers what the button does (it only says "Show" on screen)
+    togglePassword.setAttribute("aria-label", "Show password");
+
+    togglePassword.addEventListener("click", () => {
+
+        // Check whether the password is currently hidden
+        const isHidden = passwordInput.type === "password";
+
+        // Switch between hidden and visible password
+        passwordInput.type = isHidden ? "text" : "password";
+
+        // Update the button text
+        togglePassword.textContent = isHidden ? "Hide" : "Show";
+        togglePassword.setAttribute("aria-label", isHidden ? "Hide password" : "Show password");
+
+    });
+
+}
