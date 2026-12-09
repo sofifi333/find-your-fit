@@ -1,123 +1,100 @@
-<!DOCTYPE html>
+<!-- My Closet page: view, search, add, edit, and delete clothing. -->
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>My Closet | Find Your Fit</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="app.css">
-</head>
-<body>
-
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="app.css" />
+  </head>
+  <body>
     <nav>
-        
-        <a href="dashboard.html" class="logo">
+      <a href="dashboard.html" class="logo">
+        <img src="logo.png" alt="Find Your Fit" />
+      </a>
 
-            <img src="logo.png" alt="Find Your Fit">
+      <div class="navLinks">
+        <a href="closet.html" class="active">My Closet</a>
 
-        </a> 
-            
-        <div class="navLinks">
+        <a href="outfitBuilder.html">Outfit Builder</a>
 
-            <a href="closet.html" class="active">My Closet</a>
+        <a href="savedOutfits.html">Saved Outfits</a>
 
-            <a href="outfitBuilder.html">Outfit Builder</a>
-
-            <a href="savedOutfits.html">Saved Outfits</a>
-            
-            <a href="#" class="accountIcon">
-
-                <img src="accountIcon.png" alt="My account">
-
-            </a>
-
-        </div>
-
+        <a href="#" class="accountIcon">
+          <img src="accountIcon.png" alt="My account" />
+        </a>
+      </div>
     </nav>
 
     <section class="closetIntro">
+      <div class="closetIntroContent">
+        <h1>My Closet</h1>
 
-        <div class="closetIntroContent">
+        <p>Your entire wardrobe, all in one place</p>
+      </div>
 
-            <h1>My Closet</h1>
-
-            <p>Your entire wardrobe, all in one place</p>
-
-        </div>
-
-        <button class="heroButton">Add Clothing</button>
-
+      <button class="heroButton">Add Clothing</button>
     </section>
 
     <section class="closetControls">
+      <input
+        type="search"
+        id="closetSearch"
+        placeholder="Search your closet"
+        aria-label="Search your closet"
+      />
 
-        <input type="search" id="closetSearch" placeholder="Search your closet" aria-label="Search your closet">
+      <select id="closetSort" aria-label="Sort clothing">
+        <option value="">Sort By</option>
 
-        <select id="closetSort" aria-label="Sort clothing">
+        <option value="newest">Newest First</option>
 
-            <option value="">Sort By</option>
+        <option value="oldest">Oldest First</option>
 
-            <option value="newest">Newest First</option>
+        <option value="az">Name: A-Z</option>
 
-            <option value="oldest">Oldest First</option>
-
-            <option value="az">Name: A-Z</option>
-
-            <option value="za">Name: Z-A</option>
-
-        </select>
-
+        <option value="za">Name: Z-A</option>
+      </select>
     </section>
 
     <section class="closetCategories">
+      <button class="categoryButton active">All</button>
 
-        <button class="categoryButton active">All</button>
+      <button class="categoryButton">Tops</button>
 
-        <button class="categoryButton">Tops</button>
+      <button class="categoryButton">Bottoms</button>
 
-        <button class="categoryButton">Bottoms</button>
+      <button class="categoryButton">Shoes</button>
 
-        <button class="categoryButton">Shoes</button>
-
-        <button class="categoryButton">Accessories</button>
-
+      <button class="categoryButton">Accessories</button>
     </section>
 
     <section class="closetItems">
+      <p id="itemCount">Loading...</p>
 
-        <p id="itemCount">Loading...</p>
-
-        <div class="clothingGrid"></div>
-
+      <div class="clothingGrid"></div>
     </section>
 
-    <section class="addClothing" id="addClothing" hidden>
-
-    </section>
-
+    <section class="addClothing" id="addClothing" hidden></section>
 
     <footer>
+      <h3>Find Your Fit</h3>
 
-        <h3>Find Your Fit</h3>
+      <p>Your Closet. Your Style. Your Fit!</p>
 
-        <p>Your Closet. Your Style. Your Fit!</p>
+      <div class="footerLinks">
+        <a href="index.html">Home</a>
 
-        <div class="footerLinks">
+        <a href="about.html">About</a>
 
-            <a href="index.html">Home</a>
+        <a href="gettingStarted.html">Get Started</a>
+      </div>
 
-            <a href="about.html">About</a>
-
-            <a href="gettingStarted.html">Get Started</a>
-
-        </div>
-
-        <p>2026 Find Your Fit. All rights reserved</p>
-
+      <p>2026 Find Your Fit. All rights reserved</p>
     </footer>
-
 
     <script src="js/api.js"></script>
     <script src="js/closet.js"></script>
-</body>
+  </body>
 </html>
