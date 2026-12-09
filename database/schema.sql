@@ -1,21 +1,20 @@
--- =====================================================================
 -- Find Your Fit: database schema (MySQL 8)
---
+
 -- Users photograph the clothes in their wardrobe, combine those items
 -- into outfits, compare outfits side by side, save their favorite looks,
 -- and get color theory suggestions based on their profile.
---
+
 -- Run with:  mysql -h 127.0.0.1 -u root -p < database/schema.sql
 -- WARNING: this deletes and recreates the whole database (all data is lost).
--- =====================================================================
+
 
 DROP DATABASE IF EXISTS find_your_fit;
 CREATE DATABASE find_your_fit;
 USE find_your_fit;
 
--- ---------------------------------------------------------------------
+
 -- users: one row per account, plus the profile used by color theory
--- ---------------------------------------------------------------------
+
 CREATE TABLE users (
     user_id       INT AUTO_INCREMENT PRIMARY KEY,   -- unique ID, MySQL fills it in
     username      VARCHAR(50)  NOT NULL UNIQUE,     -- UNIQUE = no two users share one
@@ -34,20 +33,20 @@ CREATE TABLE users (
     created_at    TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
--- ---------------------------------------------------------------------
+ 
 -- categories: a fixed list of clothing types (Tops, Shoes, ...)
 -- Kept in its own table so the list is consistent and easy to filter by.
--- ---------------------------------------------------------------------
+ 
 CREATE TABLE categories (
     category_id INT AUTO_INCREMENT PRIMARY KEY,
     name        VARCHAR(50) NOT NULL UNIQUE
 );
 
--- ---------------------------------------------------------------------
+
 -- clothing_items: each photographed piece of clothing ("My Wardrobe")
 -- Images are NOT stored in the database. The image file is saved on the
 -- server and we store its path/URL here.
--- ---------------------------------------------------------------------
+
 CREATE TABLE clothing_items (
     item_id     INT AUTO_INCREMENT PRIMARY KEY,
     user_id     INT NOT NULL,                  -- who owns this item
@@ -58,22 +57,22 @@ CREATE TABLE clothing_items (
     image_url   VARCHAR(500) NOT NULL,         -- photo of the item
     created_at  TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
 
-    -- A FOREIGN KEY means "this value must match a row in another table".
-    -- ON DELETE CASCADE: if the user is deleted, their items are deleted too.
+    -- A FOREIGN KEY means "this value must match a row in another table"
+    -- ON DELETE CASCADE: if the user is deleted, their items are deleted too
     FOREIGN KEY (user_id)     REFERENCES users(user_id) ON DELETE CASCADE,
-    -- ON DELETE RESTRICT: you can't delete a category that items still use.
+    -- ON DELETE RESTRICT: you can't delete a category that items still use
     FOREIGN KEY (category_id) REFERENCES categories(category_id) ON DELETE RESTRICT
 );
 
--- ---------------------------------------------------------------------
+ 
 -- outfits: a named combination of items made by a user
--- ---------------------------------------------------------------------
+ 
 CREATE TABLE outfits (
     outfit_id    INT AUTO_INCREMENT PRIMARY KEY,
     user_id      INT NOT NULL,
-    name         VARCHAR(100) NOT NULL,        -- e.g. "Friday night"
+    name         VARCHAR(100) NOT NULL,        
     -- How the outfit is shown: on a standard body figure, or the item
-    -- photos stacked on top of each other.
+    -- photos stacked on top of each other
     display_mode ENUM('figure', 'stack') NOT NULL DEFAULT 'stack',
     photo_url    VARCHAR(500),                 -- optional photo of the user wearing it
     is_saved     BOOLEAN NOT NULL DEFAULT FALSE, -- TRUE = one of the user's "Saved Looks"
@@ -82,11 +81,11 @@ CREATE TABLE outfits (
     FOREIGN KEY (user_id) REFERENCES users(user_id) ON DELETE CASCADE
 );
 
--- ---------------------------------------------------------------------
+ 
 -- outfit_items: links outfits to the items in them (a "junction table")
 -- One outfit has many items, and one item can be in many outfits
 -- (a many-to-many relationship), so each pairing gets its own row.
--- ---------------------------------------------------------------------
+ 
 CREATE TABLE outfit_items (
     outfit_id INT NOT NULL,
     item_id   INT NOT NULL,
@@ -100,10 +99,10 @@ CREATE TABLE outfit_items (
     FOREIGN KEY (item_id)   REFERENCES clothing_items(item_id)  ON DELETE CASCADE
 );
 
--- ---------------------------------------------------------------------
+ 
 -- outfit_wears: each time the user wore an outfit
 -- photo_url is optional: it's the picture of the user wearing it.
--- ---------------------------------------------------------------------
+ 
 CREATE TABLE outfit_wears (
     wear_id   INT AUTO_INCREMENT PRIMARY KEY,
     outfit_id INT NOT NULL,
@@ -114,12 +113,12 @@ CREATE TABLE outfit_wears (
     FOREIGN KEY (outfit_id) REFERENCES outfits(outfit_id) ON DELETE CASCADE
 );
 
--- ---------------------------------------------------------------------
+ 
 -- color_suggestions: hardcoded color theory advice, the same for all users
 -- (Phase 2). Each row says: "people whose <trait> is <trait_value>
 -- look good in <color_name>", either for clothing or for eyeshadow.
 -- The color theory page matches these rows against the user's profile.
--- ---------------------------------------------------------------------
+ 
 CREATE TABLE color_suggestions (
     suggestion_id INT AUTO_INCREMENT PRIMARY KEY,
     trait         ENUM('eye_color', 'hair_color', 'skin_tone') NOT NULL,

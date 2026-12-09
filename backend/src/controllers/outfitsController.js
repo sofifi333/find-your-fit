@@ -1,5 +1,4 @@
-// Outfits (Phase 1 part 3 + 4, Phase 2 compare).
-//
+// Outfits (Phase 1 part 3 + 4, Phase 2 compare)
 // An outfit is a set of the user's clothing items, shown either on a
 // standard figure or stacked ("display_mode"), with an optional photo of
 // the user wearing it. Outfits can be compared side by side (2 to 4 at a
@@ -22,10 +21,10 @@ const COMPARE_MIN = 2;
 const COMPARE_MAX = 4;
 
 // ---------------------------------------------------------------------
-// Helpers:
+// HELPERS:
 // Loads outfits with their items attached, e.g.
 // { outfit_id, name, display_mode, photo_url, is_saved, items: [ {...}, ... ] }
-// Only outfits belonging to userId are ever returned.
+// Only outfits belonging to userId are ever returned
 
 async function loadOutfits(userId, { ids = null, savedOnly = false } = {}) {
   let sql = `
@@ -78,7 +77,7 @@ async function loadOutfit(userId, outfitId) {
   return { ...outfit, wears };
 }
 
-// Checks every item id belongs to the user. Returns an error message or null.
+// Checks every item id belongs to the user. Returns an error message or null
 async function checkItemsOwned(userId, itemIds) {
   if (itemIds.length === 0) return null;
   const [rows] = await pool.query(
@@ -90,7 +89,7 @@ async function checkItemsOwned(userId, itemIds) {
   return null;
 }
 
-// Validates the item_ids field. Returns { itemIds } or { error }.
+// Validates the item_ids field. Returns { itemIds } or { error }
 function readItemIds(value, { required }) {
   const itemIds = toIdList(value);
   if (itemIds === null)
@@ -104,7 +103,7 @@ function readItemIds(value, { required }) {
   return { itemIds };
 }
 
-// Replaces the items in an outfit. The order of itemIds becomes the layer order.
+// Replaces the items in an outfit. The order of itemIds becomes the layer order
 async function setOutfitItems(conn, outfitId, itemIds) {
   await conn.query("DELETE FROM outfit_items WHERE outfit_id = ?", [outfitId]);
   if (itemIds.length > 0) {
@@ -133,15 +132,13 @@ async function getOutfit(req, res) {
 }
 
 // GET /api/outfits/compare?ids=1,2,3,4
-// Returns 2 to 4 outfits, in the order asked for, to show side by side.
+// Returns 2 to 4 outfits, in the order asked for, to show side by side
 async function compareOutfits(req, res) {
   const ids = toIdList(req.query.ids);
   if (!ids || ids.length < COMPARE_MIN || ids.length > COMPARE_MAX) {
-    return res
-      .status(400)
-      .json({
-        error: `Choose ${COMPARE_MIN} to ${COMPARE_MAX} different outfits to compare (ids=1,2)`,
-      });
+    return res.status(400).json({
+      error: `Choose ${COMPARE_MIN} to ${COMPARE_MAX} different outfits to compare (ids=1,2)`,
+    });
   }
   const outfits = await loadOutfits(req.user.user_id, { ids });
   if (outfits.length !== ids.length)

@@ -1,5 +1,5 @@
 // Makes the My Closet page work: shows the user's real clothes, and makes
-// Add Clothing, Edit, Delete, search, Sort By and the category buttons work.
+// Add Clothing, Edit, Delete, search, Sort By and the category buttons work
 // Used on closet.html (after api.js).
 
 requireLogin();
@@ -21,7 +21,6 @@ let editingItem = null;      // the item being edited, or null when adding
 
 // ---------------------------------------------------------------------
 // Showing the clothes
-// ---------------------------------------------------------------------
 
 async function loadItems() {
   const params = new URLSearchParams();
@@ -43,9 +42,9 @@ function showItems(items) {
   for (const item of items) grid.appendChild(makeCard(item));
 }
 
-// Builds one card in the same layout as Kiara's example cards.
+// Builds one card in the same layout as Kiara's example cards
 // Text is set with textContent, never innerHTML, so names typed by users
-// can't inject code into the page.
+// can't inject code into the page
 function makeCard(item) {
   const card = document.createElement('div');
   card.className = 'clothingCard';
@@ -80,7 +79,7 @@ function makeCard(item) {
 }
 
 async function deleteItem(item, button) {
-  // Click Delete once to arm it, again to confirm (no pop-up needed)
+  // Click Delete once to arm it, again to confirm (we dont need popup)
   if (button.dataset.armed !== 'yes') {
     button.dataset.armed = 'yes';
     button.textContent = 'Click again to delete';
@@ -102,7 +101,7 @@ async function deleteItem(item, button) {
 
 // ---------------------------------------------------------------------
 // Category buttons, search and sort
-// ---------------------------------------------------------------------
+
 
 // Rebuilds the category buttons from the database, so they always match it
 // (this also adds Dresses and Outerwear)
@@ -133,7 +132,6 @@ sortMenu.addEventListener('change', loadItems);
 
 // ---------------------------------------------------------------------
 // Add / Edit form (shown in the empty "addClothing" section)
-// ---------------------------------------------------------------------
 
 formSection.id = 'addClothing';
 formSection.hidden = true;
@@ -179,7 +177,7 @@ function fillCategorySelect() {
   }
 }
 
-// item = null → adding a new one; item = {...} → editing that one
+// item = null ------- >>>> adding a new one; item = {...} then editing that one
 function openForm(item) {
   editingItem = item;
   form.reset();
@@ -236,7 +234,7 @@ form.addEventListener('submit', async (event) => {
 
 // ---------------------------------------------------------------------
 // Start
-// ---------------------------------------------------------------------
+
 
 async function start() {
   grid.innerHTML = '';            // remove the three example cards
@@ -250,7 +248,7 @@ async function start() {
     return;
   }
   loadItems();
-  if (location.hash === '#add') openForm(null); // e.g. from the dashboard's "Add Clothing" button
+  if (location.hash === '#add') openForm(null); // from the dashboard's "Add Clothing" button
 }
 
 start();

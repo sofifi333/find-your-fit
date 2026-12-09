@@ -1,4 +1,4 @@
--- =====================================================================
+
 -- Find Your Fit: sample data for testing
 -- Run AFTER schema.sql:  mysql -h 127.0.0.1 -u root -p < database/seed.sql
 --
@@ -6,14 +6,14 @@
 --   donny@example.com
 --   sofia@example.com
 --   kiara@example.com
--- =====================================================================
+
 USE find_your_fit;
 
 -- Categories the site will offer
 INSERT INTO categories (name) VALUES
     ('Tops'), ('Bottoms'), ('Dresses'), ('Outerwear'), ('Shoes'), ('Accessories');
 
--- Two test users. The hash below is bcrypt for "password123".
+-- Two test users. The hash below is bcrypt for "password123"
 INSERT INTO users (username, email, password_hash, eye_color, hair_color, skin_tone, gender, makeup_user) VALUES
     ('donny', 'donny@example.com', '$2b$10$8G32XFUCRHJWTIjpRp0CL.JPWYHzW0Af.DN2b5QXf2mD8N95a0l36',
         'brown', 'brown', 'medium', 'male', 'no'),
@@ -41,7 +41,7 @@ INSERT INTO clothing_items (user_id, category_id, name, color, brand, image_url)
     (1, 1, 'Red flannel',         'Red',   NULL,      '/samples/red-flannel.png'),
     (1, 6, 'Green cap',           'Green', NULL,      '/samples/green-cap.png');
 
--- Outfits. Outfit 1 is one of Donny's Saved Looks.
+-- Outfits. Outfit 1 is one of Donny's Saved Looks
 INSERT INTO outfits (user_id, name, display_mode, is_saved) VALUES
     (1, 'Casual Friday', 'figure', TRUE),    -- outfit 1
     (1, 'Smart casual',  'stack',  FALSE),   -- outfit 2
@@ -61,7 +61,7 @@ INSERT INTO outfit_wears (outfit_id, worn_on, photo_url, notes) VALUES
     (1, '2026-11-13', NULL, NULL),
     (3, '2026-08-20', NULL, 'Beach trip');
 
--- Kiara's demo account (user 3), with a small closet and one outfit.
+-- Kiara's demo account (user 3), with a small closet and one outfit
 -- Added at the end so the IDs above stay the same.
 INSERT INTO users (username, email, password_hash, eye_color, hair_color, skin_tone, makeup_user) VALUES
     ('kiara', 'kiara@example.com', '$2b$10$8G32XFUCRHJWTIjpRp0CL.JPWYHzW0Af.DN2b5QXf2mD8N95a0l36',
@@ -80,11 +80,11 @@ INSERT INTO outfits (user_id, name, display_mode, is_saved) VALUES
 INSERT INTO outfit_items (outfit_id, item_id, layer) VALUES
     (5, 10, 0), (5, 11, 1), (5, 13, 2);      -- Everyday: tee, jeans, sneakers
 
--- =====================================================================
+
 -- Color theory suggestions (Phase 2). Hardcoded, the same for all users.
 -- To show stock photos, put images in backend/public/stock/ and set
 -- image_url, e.g. UPDATE color_suggestions SET image_url = '/stock/coral-top.jpg' WHERE ...
--- =====================================================================
+
 INSERT INTO color_suggestions (trait, trait_value, kind, color_name, hex, reason) VALUES
 -- ---- Eye color → clothing
 ('eye_color', 'blue',  'clothing', 'Coral',        '#FF7F50', 'Warm orange tones are opposite blue on the color wheel, so they make blue eyes stand out'),

@@ -1,7 +1,6 @@
-// Sign up, log in, and "who am I".
-//
+// Sign up, log in, and "who am I"
 // Passwords are never stored. bcrypt turns the password into a one-way
-// "hash"; at login we hash what the user typed and compare the two.
+// "hash"; at login we hash what the user typed and compare the two
 
 const bcrypt = require('bcryptjs');
 const { pool } = require('../config/db');
@@ -72,7 +71,7 @@ async function login(req, res) {
   const found = rows[0];
 
   // Same message whether the email or the password is wrong, so the site
-  // doesn't reveal which emails have accounts.
+  // doesn't reveal which emails have accounts
   const ok = found && (await bcrypt.compare(password, found.password_hash));
   if (!ok) return res.status(401).json({ error: 'Invalid email or password' });
 

@@ -1,7 +1,7 @@
-// "My Wardrobe": the user's clothing items (Phase 1, part 2).
-// List / search / sort them, view one, add one with a photo, edit, delete.
+// "My Wardrobe": the user's clothing items (Phase 1, part 2)
+// List / search / sort them, view one, add one with a photo, edit, delete
 // Every query is limited to req.user.user_id, so users only ever see and
-// change their own clothes.
+// change their own clothes
 
 const { pool } = require('../config/db');
 const { publicPath, removeUpload } = require('../middleware/upload');
@@ -34,7 +34,7 @@ async function categoryExists(categoryId) {
   return rows.length > 0;
 }
 
-// Checks name/color/brand lengths. Returns an error message or null.
+// Checks name/color/brand lengths... Returns an error message or null
 function checkLengths({ name, color, brand }) {
   if (name !== undefined && name !== null && name.length > 100) return 'name must be 100 characters or less';
   if (color && color.length > 30) return 'color must be 30 characters or less';
@@ -60,7 +60,7 @@ async function listItems(req, res) {
   const search = String(req.query.search || '').trim();
   if (search) {
     // Matches the name, color or brand. The ? placeholders are filled in
-    // safely by mysql2, which protects against SQL injection.
+    // safely by mysql2, which protects against SQL injection!!
     sql += ' AND (ci.name LIKE ? OR ci.color LIKE ? OR ci.brand LIKE ?)';
     const like = `%${search}%`;
     params.push(like, like, like);
@@ -169,7 +169,7 @@ async function updateItem(req, res) {
 
 // DELETE /api/items/:id
 // Deletes an item and its photo. ON DELETE CASCADE in schema.sql also
-// removes it from any outfits it was in.
+// removes it from any outfits it was in
 async function deleteItem(req, res) {
   const item = await findItem(req.user.user_id, toId(req.params.id));
   if (!item) return res.status(404).json({ error: 'Item not found' });
