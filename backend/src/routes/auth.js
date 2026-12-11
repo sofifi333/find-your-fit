@@ -1,0 +1,13 @@
+// Account URLs ----- Mounted at /api/auth in app.js.
+
+const express = require("express");
+const { requireAuth } = require("../middleware/auth");
+const { signup, login, me } = require("../controllers/authController");
+
+const router = express.Router();
+
+router.post("/signup", signup); // POST /api/auth/signup
+router.post("/login", login); // POST /api/auth/login
+router.get("/me", requireAuth, me); // GET  /api/auth/me
+
+module.exports = router;

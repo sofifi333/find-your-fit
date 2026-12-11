@@ -1,0 +1,94 @@
+<!-- Displays saved outfits and lets users compare or edit their looks. -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Saved Outfits | Find Your Fit</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="app.css" />
+  </head>
+  <body>
+    <nav>
+      <a href="dashboard.html" class="logo">
+        <img src="logo.png" alt="Find Your Fit" />
+      </a>
+
+      <div class="navLinks">
+        <a href="closet.html">My Closet</a>
+
+        <a href="outfitBuilder.html">Outfit Builder</a>
+
+        <a href="savedOutfits.html" class="active">Saved Outfits</a>
+
+        <a href="#" class="accountIcon">
+          <img src="accountIcon.png" alt="My account" />
+        </a>
+      </div>
+    </nav>
+
+    <section class="closetIntro">
+      <div class="closetIntroContent">
+        <h1>Saved Outfits</h1>
+
+        <p>Every look you've built. Compare two and keep your favorite</p>
+      </div>
+
+      <a href="outfitBuilder.html" class="heroButton">Build an Outfit</a>
+    </section>
+
+    <section class="compareView" id="compareView" hidden>
+      <div class="compareHeading">
+        <h2>Look A vs. Look B</h2>
+
+        <button type="button" id="closeCompare">Close</button>
+      </div>
+
+      <div class="compareColumns" id="compareColumns"></div>
+    </section>
+
+    <section class="closetCategories" id="outfitFilters">
+      <button type="button" class="categoryButton active" data-filter="all">
+        All Outfits
+      </button>
+
+      <button type="button" class="categoryButton" data-filter="saved">
+        Saved Looks
+      </button>
+    </section>
+
+    <section class="closetItems">
+      <p id="itemCount">Loading...</p>
+
+      <div class="clothingGrid" id="outfitGrid"></div>
+    </section>
+
+    <div class="compareBar" id="compareBar" hidden>
+      <p id="compareStatus">Pick 2 outfits to compare</p>
+
+      <button type="button" id="startCompare" disabled>Compare</button>
+
+      <button type="button" id="clearCompare">Clear</button>
+    </div>
+
+    <footer>
+      <h3>Find Your Fit</h3>
+
+      <p>Your Closet. Your Style. Your Fit!</p>
+
+      <div class="footerLinks">
+        <a href="index.html">Home</a>
+
+        <a href="about.html">About</a>
+
+        <a href="gettingStarted.html">Get Started</a>
+      </div>
+
+      <p>2026 Find Your Fit. All rights reserved</p>
+    </footer>
+
+    <script src="js/api.js"></script>
+    <script src="js/looks.js"></script>
+    <script src="js/saved.js"></script>
+  </body>
+</html>
